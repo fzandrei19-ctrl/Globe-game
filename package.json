@@ -1,0 +1,25 @@
+{
+  "name": "globe-game",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "bake": "node tools/bake.mjs",
+    "test": "node test/test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "d3-geo": "^3.1.2",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "wrangler": "^4.169.0",
+    "ws": "^8.23.1"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "private": true
+}
